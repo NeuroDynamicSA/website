@@ -1,3 +1,10 @@
+// v0.14: a newly opened page always starts at the top; Back and reload keep their place
+(function(){try{var nv=performance.getEntriesByType('navigation')[0];
+ if(!location.hash&&(!nv||nv.type==='navigate')){window.scrollTo(0,0);window.addEventListener('pageshow',function(e){if(!e.persisted)window.scrollTo(0,0)})}}catch(e){}
+// smooth movement only for links that jump within the same page
+ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a)return;var id=a.getAttribute('href').slice(1),t=id&&document.getElementById(id);if(!t)return;
+  e.preventDefault();var red=matchMedia('(prefers-reduced-motion:reduce)').matches;t.scrollIntoView({behavior:red?'auto':'smooth',block:'start'});
+  if(history.pushState)history.pushState(null,'','#'+id);if(a.classList.contains('skip')){t.setAttribute('tabindex','-1');t.focus({preventScroll:true})}})})();
 (function(){
 var ND=window.NeuroDynamic; if(!ND) return;
 var head=document.querySelector('.nd-keephead'); if(head) ND.keepHeader(head);
