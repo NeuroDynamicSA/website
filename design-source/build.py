@@ -96,7 +96,7 @@ def head(title, desc, page):
 </head>
 <body class="nd" data-page="{page}">
 <a class="skip" href="#main">Skip to content</a>
-<div class="draftbar"><b>Draft v0.13</b> · English · 21 Dec 2026 · not published · marked items wait for your OK</div>
+<div class="draftbar"><b>Draft v0.14</b> · English · 21 Dec 2026 · not published · marked items wait for your OK</div>
 '''
 
 def header(page):
@@ -192,8 +192,8 @@ home = f'''
 <p class="nd-kicker" id="who-h" data-in>About Us</p>
 <p class="statement" id="stmt">NeuroDynamic is a Saudi owned consultancy focused on delivering technical excellence in the Kingdom. Come to us for innovation, stay with us for engineering superiority.</p>
 <div class="morelinks">
-<a href="about.html#why" data-in><span class="ml-k nd-data">Why NeuroDynamic</span><span class="ml-t">Saudi-based execution, cross-functional capability and critical sector experience</span><span class="ml-go">{GO}</span></a>
-<a href="about.html#team" data-in><span class="ml-k nd-data">The team</span><span class="ml-t"><span class="ml-av" aria-hidden="true">{"".join(f"<i>{t[1]}</i>" for t in v2.TEAM)}</span>Meet our co-founder and three experts</span><span class="ml-go">{GO}</span></a>
+<a href="about.html" data-in><span class="ml-k nd-data">Why NeuroDynamic</span><span class="ml-t">Saudi-based execution, cross-functional capability and critical sector experience</span><span class="ml-go">{GO}</span></a>
+<a href="about.html" data-in><span class="ml-k nd-data">The team</span><span class="ml-t"><span class="ml-av" aria-hidden="true">{"".join(f"<i>{t[1]}</i>" for t in v2.TEAM)}</span>Meet our co-founder and three experts</span><span class="ml-go">{GO}</span></a>
 </div>
 </div></section>
 

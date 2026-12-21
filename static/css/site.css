@@ -1,5 +1,5 @@
 /* NeuroDynamic website draft v0.1: page layout on top of the brand book bundle (v1.5) */
-html{scroll-behavior:smooth;scroll-padding-top:72px}
+html{scroll-padding-top:72px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 body{margin:0}
 .wrap{max-width:1312px;margin:0 auto;padding:0 32px}
