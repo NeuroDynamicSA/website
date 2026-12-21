@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What to check before a vendor hands over your platform · NeuroDynamic</title>
+<meta name="description" content="Six things your team should own and have practised before the people who built the platform leave.">
+<link rel="canonical" href="https://www.neurodynamic.sa/insights/handover/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="NeuroDynamic">
+<meta property="og:title" content="What to check before a vendor hands over your platform · NeuroDynamic">
+<meta property="og:description" content="Six things your team should own and have practised before the people who built the platform leave.">
+<meta property="og:url" content="https://www.neurodynamic.sa/insights/handover/">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://www.neurodynamic.sa/img/share.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="NeuroDynamic: enterprise infrastructure for national-scale operations">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="What to check before a vendor hands over your platform · NeuroDynamic">
+<meta name="twitter:description" content="Six things your team should own and have practised before the people who built the platform leave.">
+<meta name="twitter:image" content="https://www.neurodynamic.sa/img/share.jpg">
+<link rel="preload" href="/fonts/Inter-Variable-Latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="/img/nd-mark-gradient-on-light.svg" type="image/svg+xml">
+<link rel="icon" href="/img/favicon-48.png" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<meta name="theme-color" content="#071826">
+<link rel="stylesheet" href="/css/bundle.css">
+<link rel="stylesheet" href="/css/site.css">
+<script>document.documentElement.classList.remove('no-js')</script>
+</head>
+<body class="nd" data-page="/insights/handover/">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nd-keephead" id="top">
+<a class="brandlink" href="/" aria-label="NeuroDynamic home"><img class="lk-l" src="/img/nd-lockup-gradient-on-light.svg" alt="NeuroDynamic" width="88" height="30"><img class="lk-w" src="/img/nd-lockup-white.svg" alt="" width="88" height="30"></a>
+<nav aria-label="Main"><a href="/services/">Services</a><a href="/how-we-work/">How we work</a><a href="/about/">About Us</a></nav>
+<div class="act"><a class="nd-btn sm" href="/contact/"><span class="lg">Contact Us</span><span class="sm-only">Contact</span></a></div>
+<button class="menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="drawer"><i></i></button>
+</header>
+<div class="drawer" id="drawer"><a href="/">Home</a><a href="/services/">Services</a><ul class="dsvc"><li><a href="/services/devops/">DevOps and Platform Engineering</a></li><li><a href="/services/assessment/">Technical Assessment and Advisory</a></li><li><a href="/services/product/">Critical Product/Project Development</a></li><li><a href="/services/cloud/">Cloud Architecture and Migration</a></li><li><a href="/services/observability/">Data Infrastructure and Observability</a></li><li><a href="/services/security/">Security and Compliance</a></li><li><a href="/services/talent/">Talent Development</a></li></ul><a href="/how-we-work/">How we work</a><a href="/about/">About Us</a><a href="/insights/">Insights</a><a class="nd-btn" href="/contact/">Contact Us</a><p class="nd-data">info@neurodynamic.sa · Riyadh</p></div>
+<main id="main">
+<article class="post">
+<header class="pagehead"><div class="wrap">
+<p class="nd-kicker" data-in><a href="/insights/">Insights</a> · Handover · 5 min read</p>
+<h1 class="nd-h1" data-in>What to check before a vendor hands over your platform</h1>
+<p class="nd-lead" data-in>Six things your team should own and have practised before the people who built the platform leave.</p>
+<p class="byline" data-in>NeuroDynamic engineering · 18 Dec 2026</p>
+</div></header>
+<div class="wrap"><div class="postbody">
+<p>Most platforms are built to be handed over one day. The trouble starts when that day comes and the team taking over finds out what they don't have. A good handover is planned from the first week, and it can be checked. Here is what we look for.</p>
+
+<h2>1. The accounts are in your name</h2>
+<p>Repositories, cloud accounts, domain names, certificates and admin access should belong to your organization, with named people on your side as owners. If anything still sits in a vendor's account, list it and agree a date to move it. Access that only one outside person holds is a risk, even when that person is helpful.</p>
+
+<h2>2. Your team can rebuild it</h2>
+<p>Ask your engineers to create a fresh environment from the code, without help. If the platform is defined as code, this should take hours, not weeks. Anything they had to do by hand is a gap in the handover, so write it down and fix it before sign-off.</p>
+
+<h2>3. The runbooks have been used</h2>
+<p>A runbook nobody has followed is a guess. Each common task, such as a restart, a rollback, a certificate renewal or a scale-up, should have a runbook that someone on your team has already followed on the live system, with the vendor watching rather than doing.</p>
+
+<h2>4. Your team has been on call</h2>
+<p>Before the handover, your engineers should have taken real calls, first beside the vendor and then on their own with the vendor as backup. You learn more from two weeks of shared on-call than from any document.</p>
+
+<h2>5. You can read the costs</h2>
+<p>Your team should be able to say what each part of the platform costs each month and why. Tag cloud resources by service and owner, and make sure the person who approves the bill can see the same view.</p>
+
+<h2>6. The list is signed by both sides</h2>
+<p>Put everything above on one checklist, with a name and a date next to each line. When every line is done, both sides sign. If a line slips, it is easier to see it early and talk about it than to find it after the vendor has gone.</p>
+
+<h2>A short version to keep</h2>
+<ul>
+<li>Accounts, repositories and access are in your name</li>
+<li>Your team has rebuilt an environment from code</li>
+<li>Every common task has a runbook your team has followed</li>
+<li>Your team has run on-call, first shared, then alone</li>
+<li>Costs are tagged and someone on your side reads them</li>
+<li>Both sides have signed the checklist</li>
+</ul>
+</div></div>
+</article>
+<section class="sec wash" aria-labelledby="more-h"><div class="wrap">
+<p class="nd-kicker" data-in>Keep reading</p><h2 class="nd-h2" id="more-h" data-in style="font-size:36px">More guides</h2>
+<div class="icards two"><a class="icard" href="/insights/ai-production/" data-in><figure class="ph"><img src="/img/photo-dots.jpg" alt="A wave made of small points of light" loading="lazy"></figure>
+<div class="ib"><p class="nd-data">AI infrastructure · 5 min read</p><h3 class="nd-h4">Five questions before your first AI workload goes to production</h3><p>A demo that works is a good start. These are the questions to answer before real users and real data depend on it.</p><span class="nd-tlink">Read the guide <span class="nd-go" aria-hidden="true"><i></i><b></b></span></span></div></a><a class="icard" href="/insights/pipeline-security/" data-in><figure class="ph"><img src="/img/photo-circuit.jpg" alt="A glowing circuit plan on glass" loading="lazy"></figure>
+<div class="ib"><p class="nd-data">Security · 4 min read</p><h3 class="nd-h4">Adding security checks to every pipeline without slowing releases</h3><p>Where to put each kind of check, how to keep the noise down, and how to keep the evidence your auditors ask for.</p><span class="nd-tlink">Read the guide <span class="nd-go" aria-hidden="true"><i></i><b></b></span></span></div></a></div>
+</div></section>
+<section class="nd-stage ink close" aria-labelledby="close-h">
+<div class="wrap">
+<div class="txt"><p class="nd-kicker" data-in>Next step</p><h2 class="nd-h2" id="close-h" data-in>Ready to modernize your operations?</h2><p class="nd-lead" data-in>Connect with NeuroDynamic to discuss cloud infrastructure, AI operations, DevOps, integrations, and enterprise governance for your organization.</p>
+<div class="nd-acts" data-in><a class="nd-btn nd-tick" href="/contact/">Contact Us <span class="nd-go" aria-hidden="true"><i></i><b></b></span></a><a class="nd-btn ghost" href="mailto:info@neurodynamic.sa">info@neurodynamic.sa</a></div>
+<p class="offer" data-in>Start with a 30-minute call with our team. You leave with a roadmap, at no cost.</p></div>
+<img class="mark" src="/img/nd-mark-white.svg" alt="" width="150" height="164">
+</div>
+</section>
+</main><footer class="foot"><div class="wrap"><div class="nd-footg">
+<div class="brand"><img src="/img/nd-lockup-gradient-on-light.svg" alt="NeuroDynamic" width="88" height="30"><span class="ftag" style="color:var(--slate)">Enterprise infrastructure, DevOps operations, AI integration, and secure technology execution for modern organizations.</span><span class="nd-small">King Abdulaziz Road, Al Arid, Riyadh 13342, Saudi Arabia</span></div>
+<nav aria-label="Services footer" style="grid-column:span 2"><h4><button class="fold" type="button">Services<i aria-hidden="true"></i></button></h4><ul><li><a href="/services/devops/">DevOps and Platform Engineering</a></li><li><a href="/services/assessment/">Technical Assessment and Advisory</a></li><li><a href="/services/product/">Critical Product/Project Development</a></li><li><a href="/services/cloud/">Cloud Architecture and Migration</a></li><li><a href="/services/observability/">Data Infrastructure and Observability</a></li><li><a href="/services/security/">Security and Compliance</a></li><li><a href="/services/talent/">Talent Development</a></li></ul></nav>
+<nav aria-label="Company"><h4><button class="fold" type="button">Company<i aria-hidden="true"></i></button></h4><ul><li><a href="/how-we-work/">How we work</a></li><li><a href="/about/">About Us</a></li><li><a href="/insights/">Insights</a></li><li><a href="/contact/">Contact Us</a></li></ul></nav>
+<nav aria-label="Reach us"><h4><button class="fold" type="button">Reach us<i aria-hidden="true"></i></button></h4><ul><li><a href="mailto:info@neurodynamic.sa">info@neurodynamic.sa</a></li><li><a href="tel:+966552146661">+966 55 214 6661</a></li></ul></nav>
+<div class="legal"><span>© 2026 NeuroDynamic, a single-person limited liability company</span><a href="/privacy-policy/">Privacy Policy</a><a href="/terms-conditions/">Terms &amp; Conditions</a></div>
+</div></div></footer>
+<script src="/js/bundle.js"></script>
+<script src="/js/site.js"></script>
+</body></html>
