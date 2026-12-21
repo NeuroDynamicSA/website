@@ -1,8 +1,7 @@
 ---
 title: "Terms and Conditions"
-subtitle: ""
-# meta description
-description: "This is meta description"
+description: "The terms and conditions for using the NeuroDynamic website."
+layout: "nd-legal"
 draft: false
 ---
 

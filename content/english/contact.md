@@ -1,15 +1,6 @@
 ---
 title: "Contact Us"
-subtitle: ""
-# meta description
-description: "This is meta description"
+description: "Connect with NeuroDynamic to discuss cloud infrastructure, AI operations, DevOps, integrations, and enterprise governance for your organization."
+layout: "nd-contact"
 draft: false
-layout: "contact"
 ---
-
-
-#### Contact Info
-
-* **Phone: +966 5 52146661** 
-* **EMail: info@neurodynamic.sa**
-* **Address: Riyadh, Saudi Arabia**
