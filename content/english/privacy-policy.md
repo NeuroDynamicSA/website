@@ -1,8 +1,7 @@
 ---
 title: "Privacy Policy"
-subtitle: ""
-# meta description
-description: "This is meta description"
+description: "How NeuroDynamic collects, uses and protects personal data under the Saudi Personal Data Protection Law."
+layout: "nd-legal"
 draft: false
 ---
 
