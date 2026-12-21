@@ -6,4 +6,4 @@
   NODE_VERSION = "25.1.0"
   NPM_VERSION  = "11.6.2"
   HUGO_VERSION = "0.152.2"
-  HUGO_BASEURL = "/"
+  HUGO_BASEURL = "https://www.neurodynamic.sa/"

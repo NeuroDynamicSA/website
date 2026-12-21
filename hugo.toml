@@ -1,8 +1,10 @@
 ######################## default configuration ####################
-baseURL = "/"
+baseURL = "https://www.neurodynamic.sa/"
 title = "NeuroDynamic"
 theme = "bigspring-hugo"
 timeZone = "Asia/Riyadh"
+disableKinds = ["taxonomy", "term"]  # no tag or category pages on the redesigned site
+enableRobotsTXT = true
 
 # Post Configuration
 pagination.pagerSize = 6
