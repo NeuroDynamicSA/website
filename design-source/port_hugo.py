@@ -48,6 +48,15 @@ def launch(s):
         s = re.sub(r'<dt>Company</dt><dd>.*?</dd>', '', s, flags=re.S)
     return s
 
+import json as _json
+ORG_LD = _json.dumps({"@context": "https://schema.org", "@graph": [
+ {"@type": "Organization", "@id": SITE + "/#org", "name": "NeuroDynamic", "alternateName": "نيرو دايناميك", "url": SITE + "/",
+  "logo": SITE + "/img/logo-512.png", "image": SITE + "/img/share.jpg", "email": "info@neurodynamic.sa",
+  "description": "NeuroDynamic helps organizations design, operate, and modernize cloud, AI, and enterprise systems.",
+  "address": {"@type": "PostalAddress", "streetAddress": "King Abdulaziz Road, Al Arid", "addressLocality": "Riyadh", "postalCode": "13342", "addressCountry": "SA"},
+  "areaServed": {"@type": "Country", "name": "Saudi Arabia"}},
+ {"@type": "WebSite", "@id": SITE + "/#site", "url": SITE + "/", "name": "NeuroDynamic", "inLanguage": "en", "publisher": {"@id": SITE + "/#org"}}]}, ensure_ascii=False)
+
 def seo(s, canon, title_expr=None):
     m = re.search(r'<meta name="description" content="([^"]*)">', s)
     t = re.search(r'<title>(.*?)</title>', s).group(1)
@@ -55,7 +64,15 @@ def seo(s, canon, title_expr=None):
     tags = (f'\n<link rel="canonical" href="{canon}">'
             f'\n<meta property="og:type" content="website">\n<meta property="og:site_name" content="NeuroDynamic">'
             f'\n<meta property="og:title" content="{t}">\n<meta property="og:description" content="{d}">'
-            f'\n<meta property="og:url" content="{canon}">\n<meta name="twitter:card" content="summary">')
+            f'\n<meta property="og:url" content="{canon}">\n<meta property="og:locale" content="en_US">'
+            f'\n<meta property="og:image" content="{SITE}/img/share.jpg">\n<meta property="og:image:type" content="image/jpeg">'
+            f'\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">'
+            f'\n<meta property="og:image:alt" content="NeuroDynamic: enterprise infrastructure for national-scale operations">'
+            f'\n<meta name="twitter:card" content="summary_large_image">\n<meta name="twitter:title" content="{t}">'
+            f'\n<meta name="twitter:description" content="{d}">\n<meta name="twitter:image" content="{SITE}/img/share.jpg">')
+    if canon.rstrip("/") == SITE:
+        tags += '\n<script type="application/ld+json">' + ORG_LD + '</script>'
+
     return s.replace(m.group(0), m.group(0) + tags, 1) if m else s
 
 def tpl_escape(s):

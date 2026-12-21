@@ -713,3 +713,11 @@ figure.ph.band img{transform:scale(1.08);transition:transform .2s linear;will-ch
 .nd-kicker,.statrow .lb,.nd-footg h4,.fold,.bs-no,.svcacc .no,.phtabs button small,.nd-table th,.blegend,.ml-k{font-weight:500;letter-spacing:.07em}
 .nd-data,.nd-source,.nd-record{letter-spacing:0}
 .statrow .num,.bs-no{font-variant-numeric:tabular-nums}
+
+/* v0.13: phone hero words read clearly over the drifting dots (21 Dec) */
+@media (max-width:719px){
+ .hero.nd-ink h1.nd-display{font-weight:400;letter-spacing:-.022em}
+ .hero.nd-ink .nd-lead{color:#C9D6E0}
+ .hero.nd-ink .htxt{position:relative;z-index:1}
+ .hero.nd-ink .htxt::before{content:"";position:absolute;z-index:-1;inset:-18px -14px -22px;background:rgba(7,24,38,.86);filter:blur(22px);pointer-events:none}
+}
