@@ -87,13 +87,16 @@ def head(title, desc, page):
 <meta name="description" content="{html.escape(desc)}">
 <link rel="preload" href="fonts/Inter-Variable-Latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" href="img/nd-mark-gradient-on-light.svg" type="image/svg+xml">
+<link rel="icon" href="img/favicon-48.png" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta name="theme-color" content="#071826">
 <link rel="stylesheet" href="css/bundle.css">
 <link rel="stylesheet" href="css/site.css">
 <script>document.documentElement.classList.remove('no-js')</script>
 </head>
 <body class="nd" data-page="{page}">
 <a class="skip" href="#main">Skip to content</a>
-<div class="draftbar"><b>Draft v0.12</b> · English · 21 Dec 2026 · not published · marked items wait for your OK</div>
+<div class="draftbar"><b>Draft v0.13</b> · English · 21 Dec 2026 · not published · marked items wait for your OK</div>
 '''
 
 def header(page):
@@ -235,7 +238,7 @@ talk = f'''
 {contact_aside(company=False)}</div>
 </div></section>
 '''
-page("index.html","NeuroDynamic","Enterprise infrastructure, AI operations, and technology transformation.",home + closing(href="#talk") + talk, close=False)
+page("index.html","NeuroDynamic | Enterprise infrastructure, DevOps and AI in Saudi Arabia","NeuroDynamic helps organizations design, operate, and modernize cloud, AI, and enterprise systems. A Saudi owned consultancy in Riyadh for enterprise infrastructure, DevOps operations, and AI integration.",home + closing(href="#talk") + talk, close=False)
 
 # ---------------- SERVICES ----------------
 bar = "".join(f'<a href="#{s[0]}">{s[2].split(" and ")[0] if len(s[2])>22 else s[2]}</a>' for s in SERVICES) + f'<a class="nd-btn sm go" href="contact.html" style="height:34px">Contact Us</a>'
